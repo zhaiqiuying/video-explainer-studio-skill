@@ -1,0 +1,16 @@
+{
+  "brand": "<b>EXPLAINER</b>",
+  "output": "科普讲解视频.mp4",
+  "fps": 20,
+  "intro_sec": 2.4,
+  "loop_sec": 3.6,
+  "glow_scale": 0.085,
+  "max_focus": 4,
+  "avatar": {
+    "enabled": true,
+    "cutout": "avatar_cutout.png",
+    "display_height": 430,
+    "pad_right": 34,
+    "pad_bottom": 22
+  }
+}

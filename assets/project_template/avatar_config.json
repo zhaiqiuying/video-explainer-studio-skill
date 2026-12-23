@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "cutout": "avatar_cutout.png",
+  "mx": 146,
+  "my": 196,
+  "mw": 22,
+  "skin": [252, 242, 241],
+  "mouth_dark": [158, 86, 92],
+  "mouth_light": [222, 140, 146],
+  "hand_l": [40, 470],
+  "hand_r": [251, 470],
+  "hands": true,
+  "display_height": 430,
+  "pad_right": 34,
+  "pad_bottom": 22,
+  "bob_amp": 1.8
+}
